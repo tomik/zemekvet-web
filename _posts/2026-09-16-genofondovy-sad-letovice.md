@@ -1,0 +1,16 @@
+---
+layout: post
+title: Genofondový sad Lhota u Letovic
+contributions:
+- amount: 120,000
+  currency: CZK
+  date: 2026-09-14
+  description: Přspěvek na nákup vybavení pro údržbu genofondového sadu
+project_url: https://www.sazimestromy.cz/location/1994
+logo: genofondovy_sad_letovice_logo.jpg
+---
+
+   V roce 2022 jsme se domluvili s městem Letovice, že se pustíme do revitalizace starého sadu ve Lhotě u Letovic. Postupně jsme ho začali zbavovat náletových dřevin, ošetřovat zbylé stromy a plánovat dosadbu sadu s vizí koncepce genofondové plochy, na které bychom mohli zachraňovat staré odrůdy ovoce, jmenovitě jabloní. Staré stromy se nám za naši péči odvděčily opravdu velkou úrodou, kterou jsme ve spolupráci s Gymnáziem Boskovice sesbírali spolu se studenty. Z nasbíraného ovoce se následně nechal vyrobit a pasterovat mošt, který byl žákům k dispozici ve školní jídelně. Z této akce se stala každoroční tradice. Během roku 2022 jsem narazil na druhý městský sad, který byl zanedbaný ještě mnohem víc, odhadem zarůstal tak 50 let. Oslovil jsem město, zda bychom se mohli pustit do čištění i tohoto sadu se stejnou vizí jako u prvního a dostali jsme zelenou. Opět jsme začali s likvidací náletů a během následujících tří let vyčistili 1,5 ha plochy. Háček je však v tom, že nám město nepřispělo na tyto aktivity ani korunu a veškeré práce jsme dělali na své náklady. Po vyčištění sadu jsme prodali část dřeva a spolu s grantem od Nadace Letovice jsme byli schopni pořídit aspoň základní techniku na údržbu bylinného patra v sadech, jelikož ani tuto činnost město nezajistilo a hrozilo, že pracně vyčištěná plocha opět zaroste trním a křovinami. Naštěstí se podařilo aspoň základ pro údržbu zajistit. Na podzim roku 2024 a na jaře 2025 jsme v prvním sadu provedli dosadbu za pomoci Sázíme stromy a v letošním roce jsme sad přihlásili do evidence genofondových ploch pod ČSOP. Dosadbu druhého sadu plánujeme letos na podzim, případně na jaře a řešíme mnoho otázek. Na obou plochách jsou například přítomny pařezy po likvidaci náletů, které nám ničí naší těžce získanou techniku a je nutné je odstranit nejlépe pařezovou frézou. Vysazené stromky budou v době suchých let potřebovat zajistit zálivku, nejlépe pomocí závlahových vaků. Dále by určitě stromkům pomohlo využít hydrogel či pelety z ovčí vlny při výsadbě pro podporu vododržnosti půdy a v neposlední řadě by se hodily finance na pořízení další techniky pro údržbu sadů. Když by se podařilo všechny tyto věci zajistit, tak budou mít nově vysazené stromky o poznání větší šanci přežít a plnit nezastupitelnou funkci, kterou budou v genofondu mít. Za zmínku stojí, že už nyní víme, že budou do sadu v Letovicích letos dosazeny velmi vzácné odrůdy třešní získané z Německa, dále vzácné odrůdy hrušní, které díky dlouhodobé práci nashromáždil ČSOP v rámci záchrany starých odrůd. V neposlední řadě bude sad osazen starými odrůdami, které byly nalezeny  a zachráněný v širokém okolí. Zde budou k dispozici pro návštěvníky k ochutnání i jako zdroj genetického materiálu. Dále je v plánu do sadu doplnit lavičky a informační tabulky ke každému stromku se jménem odrůdy a krátkým popisem.
+
+
+(převzato z e-mailové komunikace projektu)
