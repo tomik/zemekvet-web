@@ -1,13 +1,20 @@
 ---
 layout: post
-title: Klára Kasperová
-amount: 120,000
-currency: CZK
-description: Podpora rozvoje ekologického hospodaření
-project_url: https://www.plodyzahrady.cz/post/ekofarma-krizany
+title: Tinktury z podještědí
+contributions:
+- amount: 120,000
+  currency: CZK
+  date: 2023-06-22
+  description: Podpora rozvoje ekologického hospodaření
+- amount: 150,000
+  currency: CZK
+  date: 2023-09-21
+  description: Příspěvek na koupi skleníku
+project_url: https://www.tinkturyzpodjestedi.cz
 logo: tinktury_logo.jpg
 ---
-Klára Kasperová se dlouhodobě zabývá ekologickým zemědělstvím, udržitelným hospodařením, permakulturou. 
 
-Nově začíná s výrobou bylinných tinktur. Tyto tinktury a extrakty z čerstvých bylin pocházejí z malebného kraje Podještědí na Liberecku, kde je na lokální malé ekofarmě Křižany pěstuje, zpracovává a připravuje.
+Paní Klára Kasperová se dlouhodobě zabývá ekologickým zemědělstvím, udržitelným hospodařením, permakulturou. 
+
+Od roku 2023 začíná vyrábí i bylinné tinktury. Tyto tinktury a extrakty z čerstvých bylin pocházejí z malebného kraje Podještědí na Liberecku, kde je na lokální malé ekofarmě Křižany pěstuje, zpracovává a připravuje.
 
