@@ -6,11 +6,11 @@ Work in the local checkout requested by the user (normally `~/src/zemekvet-web`)
 
 ## Workflow documentation
 
-Commit each subsequent change to `AGENTS.md` in its own local commit containing only this file. Use a concise message describing what changed. Keep these commits separate from project additions and revisions.
+Commit each subsequent change to `AGENTS.md` in its own local commit containing only this file. Include `AGENTS.md` in the commit message and briefly describe what changed. Keep these commits separate from project additions and revisions.
 
 ## Select the next entry
 
-Start only when the user requests a batch. Use the agreed number of entries. If the count is unclear, ask. Use the requested workbook and year sheet. The reference workbook is `~/Downloads/Podporene projekty seznam.xlsx`, sheet `2026`. Leave the workbook unchanged during preparation, local commits and review. Follow the approval procedure below before updating column H.
+Start only when the user requests a batch. Use the agreed number of entries. If the count is unclear, ask. Use the local Zeměkvět workbook at `~/Downloads/Podporene projekty seznam.xlsx` for row selection and approved updates. Use the requested year sheet (reference sheet `2026`). Verify the file and sheet before starting. If the file is missing or ambiguous, ask which local workbook to use. Leave the workbook unchanged during preparation, local commits and review. Follow the approval procedure below before updating column H.
 
 Read from top to bottom. Check both the value and cell fill in column H.
 
@@ -87,6 +87,6 @@ For Žirafa Bílovice, adults and children making wreaths around a shared table 
 
 1. After the local commits, let the user review the batch. Keep one local commit per newly added project, including all review revisions. Before rewriting history, verify that every affected commit is unpublished. Amend the project commit if it is the latest, or fold corrections into the appropriate earlier local commit while preserving later projects as separate commits. Preserve unrelated work and staging. Never rewrite published commits. Verify the final files, report updated commit hashes and present the revised result for review. Keep a record of the workbook, sheet, row, project, payment date, amount and commit for each entry.
 2. Wait for the user's explicit final approval of the batch or specific entries. That green light authorizes the spreadsheet update. A local commit, a request for revisions or approval of this workflow alone does not. If the scope is unclear, ask which entries are approved.
-3. Reopen the latest version of the original source workbook. Match each approved contribution by project, payment date and amount on the correct sheet, checking for moved rows. Pause on ambiguous or conflicting matches.
+3. Reopen the same local workbook before applying any status changes. Match each approved contribution by project, payment date and amount on the correct sheet, checking for moved rows. Pause on ambiguous or conflicting matches.
 4. For approved entries only, set the red, orange or yellow status in column H to Ano with a blue fill (#9DC3E6). Only the user changes blue to green. Preserve all other cells and workbook features.
-5. Save the original workbook in place. Reopen it and verify the approved values and blue formatting. Report the sheet, rows and projects updated, and flag anything still pending. Approval never authorizes a push.
+5. Save to the same local workbook. If the file changed during preparation, reload it and recheck the matches before applying only approved edits. Reopen the saved file and verify the approved values and blue formatting. Report the sheet, rows and projects updated, and flag anything still pending. Approval never authorizes a push.
