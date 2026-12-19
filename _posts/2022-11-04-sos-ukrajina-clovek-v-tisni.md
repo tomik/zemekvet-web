@@ -26,6 +26,10 @@ contributions:
     currency: CZK
     description: Příspěvek na materiální pomoc Ukrajině
     date: 2026-09-22
+  - amount: 1,500,000
+    currency: CZK
+    date: 2026-12-14
+    description: Příspěvek na projekt SOS Ukrajina
 project_url: https://www.clovekvtisni.cz/co-delame/humanitarni-a-rozvojova-pomoc/ukrajina
 logo: sos_ukrajina_logo.jpg
 ---
