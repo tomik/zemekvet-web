@@ -15,6 +15,10 @@ contributions:
   currency: CZK
   date: 2025-10-31
   description: Nákup vybavení na paličkování a jiné náklady spojené s projektem Nitky tradice
+- amount: 300,000
+  currency: CZK
+  date: 2026-11-09
+  description: Příspěvek na vybavení pro paličkování a další náklady projektu Nitky tradice
 logo: black_sphere.jpg
 ---
 
