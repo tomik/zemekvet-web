@@ -7,6 +7,10 @@ contributions:
   currency: CZK
   date: 2025-05-22
   description: Příspěvek na rekonstrukci topného systému
+- amount: 270,000
+  currency: CZK
+  date: 2026-11-06
+  description: Příspěvek na rekonstrukci střechy
 logo: zs_slunovrat_logo.jpg
 ---
 
