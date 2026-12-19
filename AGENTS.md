@@ -80,7 +80,7 @@ For Žirafa Bílovice, adults and children making wreaths around a shared table 
 
 1. Check the post against the spreadsheet, relevant correspondence and any user-supplied purpose. Validate the YAML, dates, amount, Czech text, attribution, URL and image references. Confirm both JPEGs open and the thumbnail is legible.
 2. Review the exact changes. Stage only this entry's post, photo and thumbnail. Use explicit paths for staging and committing so unrelated staged files stay out of the commit.
-3. For each completed new entry in an agreed batch, make one local commit before moving to the next. Use a message such as `Added Žirafa Bílovice project`. No separate photo or commit approval is needed unless the user requests it.
+3. Make one local commit for each completed entry before moving to the next. For a new project, use `Added <project name>.` For an existing project receiving a new contribution, use `Updated <project name> with new contribution.` Use the post title as the project name and include the final period. No separate photo or commit approval is needed unless the user requests it.
 4. Verify the commit contents and working tree. Stop at the agreed count or at a question requiring user input. Report completed rows, project names, local commit hashes, photo sources and any outstanding questions. Leave all pushing to the user.
 
 ## Review and update the source workbook
