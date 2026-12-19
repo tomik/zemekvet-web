@@ -1,9 +1,15 @@
 ---
 layout: post
 title: Vlněný ateliér
-amount: 100,000
-currency: CZK
-description: Příspěvek na vybavení ateliéru
+contributions:
+- amount: 100,000
+  currency: CZK
+  date: 2024-12-05
+  description: Příspěvek na vybavení ateliéru
+- amount: 60,000
+  currency: CZK
+  date: 2026-11-09
+  description: Příspěvek na vybavení dílny pro zpracování vlny
 project_url: https://www.facebook.com/profile.php?id=100062937415440
 logo: vlneny_atelier_logo.jpg
 ---
