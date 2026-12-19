@@ -1,9 +1,15 @@
 ---
 layout: post
 title: LMŠ Dobroděj
-amount: 80,000
-currency: CZK
-description: Příspěvek na vybudování týpí
+contributions:
+- amount: 80,000
+  currency: CZK
+  date: 2024-08-21
+  description: Příspěvek na vybudování týpí
+- amount: 60,000
+  currency: CZK
+  date: 2026-11-11
+  description: Příspěvek na úpravu venkovních prostor lesní mateřské školy
 project_url: https://lmsdobrodej.webnode.cz/
 logo: lms_dobrodej_logo.jpg
 ---
